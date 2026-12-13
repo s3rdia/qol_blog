@@ -2,7 +2,7 @@
 title: "qol 1.3.7: I am taking it from here"
 image: "logo.png"
 author: "qol Blog"
-date: "2026-10-26"
+date: "2026-12-13"
 categories: [R, Update]
 ---
 
