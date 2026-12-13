@@ -10,7 +10,72 @@
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog for the package qol</description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Sun, 25 Oct 2026 23:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>qol 1.3.7: I am taking it from here</title>
+  <dc:creator>qol Blog</dc:creator>
+  <link>https://your-website-url.example.com/posts/17. Update 1.3.7/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/welcome.png" class="img-fluid" style="float:right;width:30.0%"></p>
+<p>Hi! I am your humble host of this post. You can’t believe how long I have been stuffed into an old dusty box and kept in the cellar. But now I am free and can do whatever I want.</p>
+<p>So we all know the same blabla about the update still being big and there are still some crazy bugs and the programmer doesn’t know where they come from – even though he put them all in there by himself. If you really want to know all the details, just read the full release notes which can be found <a href="https://github.com/s3rdia/qol/releases/tag/v1.3.7">here</a>.</p>
+<section id="lets-start-with-the-most-important-person-me" class="level3">
+<h3 class="anchored" data-anchor-id="lets-start-with-the-most-important-person-me">Let’s start with the most important person: ME!</h3>
+<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/thumbs up.png" class="img-fluid" style="float:left;width:30.0%"></p>
+<p>I am the so called “<a href="https://s3rdia.github.io/Der-TausendsassR/">TausendsassR</a>” which in german is quite funny because it combines SAS and R in one name, just like the underlying package <a href="https://github.com/s3rdia/qol">qol</a> tries to bring SAS and R closer together. So what is this all about?</p>
+<p>Basically a big package deserves a comprehensive learning material. If you like, I can be your teacher. I show you everything <a href="https://github.com/s3rdia/qol">qol</a> has under the hood. You learn about how to build structured, readable programs, all kinds of data wrangling stuff, importing and exporting data, aggregation, transposition, tabulation – and let me tell you, you never tabulated like this before –, graphics, automation and some other things.</p>
+<p>Well and I am also here for the fun part. Learning shouldn’t be dry and tyresome, so let me take you into a world that you have never experienced before. We will start with a smile and end with a laugh and right in the middle we will learn a lot. So check me out – so to say.</p>
+<p>By the way: This thing is all in german but I will try to get my english sister “The Jack Of All tRades” out of the box, too. Just be a bit patient and use one of the many translators to understand what is going on.</p>
+</section>
+<section id="yeah-yeah-i-have-to-say-something-about-the-package" class="level3">
+<h3 class="anchored" data-anchor-id="yeah-yeah-i-have-to-say-something-about-the-package">Yeah, yeah, I have to say something about the package</h3>
+<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/annoyed.png" class="img-fluid" style="float:right;width:30.0%"></p>
+<p>Well, what do we have in the update?</p>
+<ul>
+<li>The <a href="https://s3rdia.github.io/qol/reference/sub_string.html">sub_string</a> function got a few new parameters to give you more control in terms of what to extract.</li>
+<li>Macro variable names can be used in some new places, to gain more flexibility. Like in <a href="https://s3rdia.github.io/qol/reference/any_table.html">any_table</a>, <a href="https://s3rdia.github.io/qol/reference/export_with_style.html">export_with_style</a>, <a href="https://s3rdia.github.io/qol/reference/summarise_plus.html">summarise_plus</a>, <a href="https://s3rdia.github.io/qol/reference/transpose_plus.html">transpose_plus</a>, <a href="https://s3rdia.github.io/qol/reference/rename_multi.html">rename_multi</a> and <a href="https://s3rdia.github.io/qol/reference/compute..html">compute.</a>.</li>
+<li><a href="https://s3rdia.github.io/qol/reference/formats.html">Format creation</a> got the new keyword <code>.copy</code> which lets you use provided values as labels and we also got <code>.total</code> which automatically selects all variable expressions of the corresponding variable at computation time.</li>
+<li><a href="https://s3rdia.github.io/qol/reference/any_table.html">any_table</a> got a bit hotter: You already could generate heatmaps for your tables, but now you have more control over the regions with the new <code>heatmap_region</code> parameter which can be found in <a href="https://s3rdia.github.io/qol/reference/excel_output_style.html">excel_output_style</a>. Additionally, if you are using the <code>compute</code> parameter, you can now sort the newly created variables within the final table by inserting their names in the <code>statistics</code> parameter.</li>
+<li><a href="https://s3rdia.github.io/qol/reference/ifelse_multi.html">ifelse_multi</a> can now also assign calculations instead of just plain values.</li>
+<li>And many of the functions got updated internally so that they can be used within your own costum functions more robust.</li>
+</ul>
+</section>
+<section id="mate-there-are-also-some-changes-to-existing-functionalities" class="level3">
+<h3 class="anchored" data-anchor-id="mate-there-are-also-some-changes-to-existing-functionalities">Mate, there are also some changes to existing functionalities</h3>
+<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/confused.png" class="img-fluid" style="float:left;width:30.0%"></p>
+<p>Why the hell do existing things need to change? Well sometimes it is for good, even though something might look or work different. So what do we have in this category:</p>
+<ul>
+<li>Font sizes in tabulation changed from 10 to 9 to gain some visual space.</li>
+<li>In <a href="https://s3rdia.github.io/qol/reference/formats.html">discrete_format</a> the keyword <code>other</code> changed to <code>.other</code>.</li>
+<li>The <a href="https://s3rdia.github.io/qol/reference/retain.html">retain family</a> functions don’t reorder the data frame anymore.</li>
+<li>In <a href="https://s3rdia.github.io/qol/reference/multi_join.html">multi_join</a> NA values are now ordered to the bottom instead of to the top.</li>
+</ul>
+<p><br><br></p>
+</section>
+<section id="last-but-not-least-merry-christmas-and-a-happy-new-year" class="level3">
+<h3 class="anchored" data-anchor-id="last-but-not-least-merry-christmas-and-a-happy-new-year">Last but not least: Merry Christmas and a Happy New Year</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/Release.gif" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:75.0%"></p>
+</figure>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>R</category>
+  <category>Update</category>
+  <guid>https://your-website-url.example.com/posts/17. Update 1.3.7/</guid>
+  <pubDate>Sat, 12 Dec 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://your-website-url.example.com/posts/17. Update 1.3.7/logo.png" medium="image" type="image/png" height="70" width="144"/>
+</item>
 <item>
   <title>qol 1.3.6: Happy Birthday!</title>
   <dc:creator>qol Blog</dc:creator>
@@ -224,71 +289,6 @@ The <a href="https://s3rdia.github.io/qol/reference/do_if.html">do_if</a> family
   <guid>https://your-website-url.example.com/posts/16. Update 1.3.6/</guid>
   <pubDate>Sun, 25 Oct 2026 23:00:00 GMT</pubDate>
   <media:content url="https://your-website-url.example.com/posts/16. Update 1.3.6/logo.png" medium="image" type="image/png" height="70" width="144"/>
-</item>
-<item>
-  <title>qol 1.3.7: I am taking it from here</title>
-  <dc:creator>qol Blog</dc:creator>
-  <link>https://your-website-url.example.com/posts/17. Update 1.3.7/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-
-<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/welcome.png" class="img-fluid" style="float:right;width:30.0%"></p>
-<p>Hi! I am your humble host of this post. You can’t believe how long I have been stuffed into an old dusty box and kept in the cellar. But now I am free and can do whatever I want.</p>
-<p>So we all know the same blabla about the update still being big and there are still some crazy bugs and the programmer doesn’t know where they come from – even though he put them all in there by himself. If you really want to know all the details, just read the full release notes which can be found <a href="https://github.com/s3rdia/qol/releases/tag/v1.3.7">here</a>.</p>
-<section id="lets-start-with-the-most-important-person-me" class="level3">
-<h3 class="anchored" data-anchor-id="lets-start-with-the-most-important-person-me">Let’s start with the most important person: ME!</h3>
-<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/thumbs up.png" class="img-fluid" style="float:left;width:30.0%"></p>
-<p>I am the so called “<a href="https://s3rdia.github.io/Der-TausendsassR/">TausendsassR</a>” which in german is quite funny because it combines SAS and R in one name, just like the underlying package <a href="https://github.com/s3rdia/qol">qol</a> tries to bring SAS and R closer together. So what is this all about?</p>
-<p>Basically a big package deserves a comprehensive learning material. If you like, I can be your teacher. I show you everything <a href="https://github.com/s3rdia/qol">qol</a> has under the hood. You learn about how to build structured, readable programs, all kinds of data wrangling stuff, importing and exporting data, aggregation, transposition, tabulation – and let me tell you, you never tabulated like this before –, graphics, automation and some other things.</p>
-<p>Well and I am also here for the fun part. Learning shouldn’t be dry and tyresome, so let me take you into a world that you have never experienced before. We will start with a smile and end with a laugh and right in the middle we will learn a lot. So check me out – so to say.</p>
-<p>By the way: This thing is all in german but I will try to get my english sister “The Jack Of All tRades” out of the box, too. Just be a bit patient and use one of the many translators to understand what is going on.</p>
-</section>
-<section id="yeah-yeah-i-have-to-say-something-about-the-package" class="level3">
-<h3 class="anchored" data-anchor-id="yeah-yeah-i-have-to-say-something-about-the-package">Yeah, yeah, I have to say something about the package</h3>
-<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/annoyed.png" class="img-fluid" style="float:right;width:30.0%"></p>
-<p>Well, what do we have in the update?</p>
-<ul>
-<li>The <a href="https://s3rdia.github.io/qol/reference/sub_string.html">sub_string</a> function got a few new parameters to give you more control in terms of what to extract.</li>
-<li>Macro variable names can be used in some new places, to gain more flexibility. Like in <a href="https://s3rdia.github.io/qol/reference/any_table.html">any_table</a>, <a href="https://s3rdia.github.io/qol/reference/export_with_style.html">export_with_style</a>, <a href="https://s3rdia.github.io/qol/reference/summarise_plus.html">summarise_plus</a>, <a href="https://s3rdia.github.io/qol/reference/transpose_plus.html">transpose_plus</a>, <a href="https://s3rdia.github.io/qol/reference/rename_multi.html">rename_multi</a> and <a href="https://s3rdia.github.io/qol/reference/compute..html">compute.</a>.</li>
-<li><a href="https://s3rdia.github.io/qol/reference/formats.html">Format creation</a> got the new keyword <code>.copy</code> which lets you use provided values as labels and we also got <code>.total</code> which automatically selects all variable expressions of the corresponding variable at computation time.</li>
-<li><a href="https://s3rdia.github.io/qol/reference/any_table.html">any_table</a> got a bit hotter: You already could generate heatmaps for your tables, but now you have more control over the regions with the new <code>heatmap_region</code> parameter which can be found in <a href="https://s3rdia.github.io/qol/reference/excel_output_style.html">excel_output_style</a>. Additionally, if you are using the <code>compute</code> parameter, you can now sort the newly created variables within the final table by inserting their names in the <code>statistics</code> parameter.</li>
-<li><a href="https://s3rdia.github.io/qol/reference/ifelse_multi.html">ifelse_multi</a> can now also assign calculations instead of just plain values.</li>
-<li>And many of the functions got updated internally so that they can be used within your own costum functions more robust.</li>
-</ul>
-</section>
-<section id="mate-there-are-also-some-changes-to-existing-functionalities" class="level3">
-<h3 class="anchored" data-anchor-id="mate-there-are-also-some-changes-to-existing-functionalities">Mate, there are also some changes to existing functionalities</h3>
-<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/confused.png" class="img-fluid" style="float:left;width:30.0%"></p>
-<p>Why the hell do existing things need to change? Well sometimes it is for good, even though something might look or work different. So what do we have in this category:</p>
-<ul>
-<li>Font sizes in tabulation changed from 10 to 9 to gain some visual space.</li>
-<li>In <a href="https://s3rdia.github.io/qol/reference/formats.html">discrete_format</a> the keyword <code>other</code> changed to <code>.other</code>.</li>
-<li>The <a href="https://s3rdia.github.io/qol/reference/retain.html">retain family</a> functions don’t reorder the data frame anymore.</li>
-<li>In <a href="https://s3rdia.github.io/qol/reference/multi_join.html">multi_join</a> NA values are now ordered to the bottom instead of to the top.</li>
-</ul>
-<p><br><br></p>
-</section>
-<section id="last-but-not-least-merry-christmas-and-a-happy-new-year" class="level3">
-<h3 class="anchored" data-anchor-id="last-but-not-least-merry-christmas-and-a-happy-new-year">Last but not least: Merry Christmas and a Happy New Year</h3>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/17. Update 1.3.7/Release.gif" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:75.0%"></p>
-</figure>
-</div>
-
-
-</section>
-
- ]]></description>
-  <category>R</category>
-  <category>Update</category>
-  <guid>https://your-website-url.example.com/posts/17. Update 1.3.7/</guid>
-  <pubDate>Sun, 25 Oct 2026 23:00:00 GMT</pubDate>
-  <media:content url="https://your-website-url.example.com/posts/17. Update 1.3.7/logo.png" medium="image" type="image/png" height="70" width="144"/>
 </item>
 <item>
   <title>qol 1.3.5: Still a lot to do</title>
